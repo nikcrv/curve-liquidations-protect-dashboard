@@ -1,6 +1,6 @@
 // Final corrected liquidations file
 // Date range: 2023-05-01 to 2026-12-08
-// Generated at: 2026-12-07T14:11:44.859096
+// Generated at: 2026-12-07T14:33:42.434985
 // 
 // CORRECTIONS APPLIED:
 // 1. Soft positions with hard liquidations use TVL at hard liquidation date
@@ -114534,9 +114534,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 282062.502151618,
         "price": 63628.220977588375,
         "tvl": 406793.172593683,
-        "records_count": 152,
+        "records_count": 154,
         "first_dt": "2026-11-18T16:00:11Z",
-        "last_dt": "2026-12-07T12:00:11Z"
+        "last_dt": "2026-12-07T14:24:11Z"
       },
       {
         "platform": "crvUSD",
