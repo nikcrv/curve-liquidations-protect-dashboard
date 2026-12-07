@@ -1,6 +1,6 @@
 // Final corrected liquidations file
 // Date range: 2023-05-01 to 2026-12-08
-// Generated at: 2026-12-07T12:35:11.240388
+// Generated at: 2026-12-07T14:11:44.859096
 // 
 // CORRECTIONS APPLIED:
 // 1. Soft positions with hard liquidations use TVL at hard liquidation date
