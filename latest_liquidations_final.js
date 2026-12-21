@@ -1,6 +1,6 @@
 // Final corrected liquidations file
-// Date range: 2023-05-01 to 2026-12-21
-// Generated at: 2026-12-20T20:56:37.810966
+// Date range: 2023-05-01 to 2026-12-22
+// Generated at: 2026-12-21T01:04:34.689018
 // 
 // CORRECTIONS APPLIED:
 // 1. Soft positions with hard liquidations use TVL at hard liquidation date
@@ -68798,14 +68798,14 @@ window.SOFT_LIQUIDATIONS_DATA = {
   "soft_liquidations": {
     "summary": {
       "total_positions": 5081,
-      "total_tvl": 613273584.9475422,
-      "total_debt": 580812637.5252553,
+      "total_tvl": 613273605.7523785,
+      "total_debt": 580812685.1724876,
       "llamalend_positions": 2238,
-      "llamalend_tvl": 208866024.04516086,
-      "llamalend_debt": 200414392.0295906,
+      "llamalend_tvl": 208866044.84999713,
+      "llamalend_debt": 200414432.18218064,
       "crvusd_positions": 2843,
       "crvusd_tvl": 404407560.90238136,
-      "crvusd_debt": 380398245.4956647,
+      "crvusd_debt": 380398252.990307,
       "synthetic_positions": 96,
       "corrected_positions": 594
     },
@@ -69224,9 +69224,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.22386814845000572,
         "price": 60127.81442440082,
         "tvl": 1.1183773482938553e-11,
-        "records_count": 3997,
+        "records_count": 3999,
         "first_dt": "2025-04-24T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-07-01"
       },
@@ -69564,9 +69564,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1.32641414875e-07,
         "price": 0.13342491647761387,
         "tvl": 1.675997994527518e-07,
-        "records_count": 169,
+        "records_count": 171,
         "first_dt": "2026-12-03T11:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-12-18"
       },
@@ -69984,9 +69984,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.00134085385947798,
         "price": 1663.9562141126714,
         "tvl": 0.00157913818454991,
-        "records_count": 405,
+        "records_count": 407,
         "first_dt": "2026-06-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-11-27"
       },
@@ -70444,9 +70444,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.8298797373989317,
         "price": 2517.9460357652606,
         "tvl": 0.8962665890421382,
-        "records_count": 3813,
+        "records_count": 3815,
         "first_dt": "2025-02-24T23:58:35Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-03-02"
       },
@@ -70664,9 +70664,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 10208.172918414748,
         "price": 0.6908772484550046,
         "tvl": 13097.408783514924,
-        "records_count": 3696,
+        "records_count": 3698,
         "first_dt": "2025-09-22T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-10-10"
       },
@@ -71204,9 +71204,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 6106.416836845971,
         "price": 2334.9606168594605,
         "tvl": 6665.871286556226,
-        "records_count": 538,
+        "records_count": 540,
         "first_dt": "2026-10-24T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-10-29"
       },
@@ -71264,9 +71264,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 10.448218364908922,
         "price": 0.5205328654443898,
         "tvl": 13.25876060325206,
-        "records_count": 4449,
+        "records_count": 4451,
         "first_dt": "2025-02-02T19:59:35Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-07-08"
       },
@@ -72284,9 +72284,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 10.564459413662075,
         "price": 0.5592669007889391,
         "tvl": 14.363134366593028,
-        "records_count": 3943,
+        "records_count": 3945,
         "first_dt": "2025-02-25T07:58:23Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-07-09"
       },
@@ -73284,9 +73284,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1033.1297141847122,
         "price": 1.0007111450693373,
         "tvl": 1040.1307695006547,
-        "records_count": 5349,
+        "records_count": 5351,
         "first_dt": "2025-02-11T07:57:23Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-08-01"
       },
@@ -73444,9 +73444,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 3.723256127208996,
         "price": 1.0001426532596045,
         "tvl": 3.7630571967009434,
-        "records_count": 5421,
+        "records_count": 5423,
         "first_dt": "2025-02-05T07:58:35Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-07-07"
       },
@@ -76484,9 +76484,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.10258476006038723,
         "price": 2350.6364516682866,
         "tvl": 0.11395085425570081,
-        "records_count": 2434,
+        "records_count": 2436,
         "first_dt": "2026-02-01T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-02-02"
       },
@@ -78044,9 +78044,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 173834.43300023628,
         "price": 4132.018750455219,
         "tvl": 173489.18778893276,
-        "records_count": 2519,
+        "records_count": 2520,
         "first_dt": "2025-10-11T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-10-12"
       },
@@ -78144,9 +78144,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.11795608178456456,
         "price": 47517.574317806626,
         "tvl": 1.2212016599676303e-11,
-        "records_count": 98,
+        "records_count": 99,
         "first_dt": "2026-12-04T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-12-10"
       },
@@ -78224,9 +78224,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1.0716278043391128,
         "price": 2874.14065300821,
         "tvl": 1.1039024661068069,
-        "records_count": 3421,
+        "records_count": 3422,
         "first_dt": "2025-02-02T23:56:47Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-02-03"
       },
@@ -79724,9 +79724,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.06701883059968039,
         "price": 47517.574317806626,
         "tvl": 0.0076028118908490604,
-        "records_count": 101,
+        "records_count": 102,
         "first_dt": "2026-12-03T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-12-10"
       },
@@ -80544,9 +80544,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.4034249092688272,
         "price": 70083.20724128328,
         "tvl": 0.48147163374761615,
-        "records_count": 690,
+        "records_count": 691,
         "first_dt": "2026-02-06T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-02-06"
       },
@@ -80584,9 +80584,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.17720196715858758,
         "price": 2326.1962213593997,
         "tvl": 0.19867942827209992,
-        "records_count": 1653,
+        "records_count": 1654,
         "first_dt": "2025-03-04T03:57:23Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-02-01"
       },
@@ -80604,9 +80604,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.13427167097890957,
         "price": 1950.5509545701411,
         "tvl": 0.15026997600026093,
-        "records_count": 499,
+        "records_count": 500,
         "first_dt": "2025-04-06T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-02-11"
       },
@@ -80624,9 +80624,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.03358120657086525,
         "price": 2816.0779206118814,
         "tvl": 0.03707984093351312,
-        "records_count": 1899,
+        "records_count": 1900,
         "first_dt": "2025-02-28T07:55:59Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2025-12-17"
       },
@@ -80664,9 +80664,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.02174022350219052,
         "price": 60657.54895336653,
         "tvl": 0.021230142133678284,
-        "records_count": 210,
+        "records_count": 211,
         "first_dt": "2026-06-06T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-11-26"
       },
@@ -80684,9 +80684,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 0.0017073589175344,
         "price": 2119.2364320216366,
         "tvl": 0.0018890020231373441,
-        "records_count": 144,
+        "records_count": 145,
         "first_dt": "2026-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z",
+        "last_dt": "2026-12-21T00:00:11Z",
         "_corrected": true,
         "_correction_date": "2026-11-26"
       },
@@ -81187,12 +81187,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sDOLA",
         "collateral": 710112.357144288,
         "collateral_up": 710523.1063805077,
-        "debt": 992586.1544206832,
+        "debt": 992607.9256114219,
         "price": 1.4293853507843914,
         "tvl": 1015611.3196541175,
-        "records_count": 175,
+        "records_count": 177,
         "first_dt": "2026-12-03T11:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -81241,12 +81241,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxUSD",
         "collateral": 808415.4180363205,
         "collateral_up": 808415.4180407971,
-        "debt": 965242.8562453345,
-        "price": 1.2262101076640581,
-        "tvl": 991287.1567930904,
-        "records_count": 428,
+        "debt": 965259.5381269046,
+        "price": 1.2262358429924631,
+        "tvl": 991307.9616293614,
+        "records_count": 430,
         "first_dt": "2026-11-07T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -81712,9 +81712,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 398596.3857299672,
         "price": 0.7664712033098542,
         "tvl": 536231.7259956404,
-        "records_count": 3761,
+        "records_count": 3763,
         "first_dt": "2025-08-29T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -81799,12 +81799,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 450207.2089775879,
         "collateral_up": 503572.65116647125,
-        "debt": 374892.63517842,
+        "debt": 374892.6351784308,
         "price": 0.5856338700894965,
         "tvl": 294909.20057384856,
-        "records_count": 3748,
+        "records_count": 3750,
         "first_dt": "2024-10-25T23:56:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -82321,12 +82321,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 224156.07119058666,
         "collateral_up": 255694.00259581677,
-        "debt": 223298.16692101982,
+        "debt": 223298.16692102625,
         "price": 0.634841059210414,
         "tvl": 162325.05144167866,
-        "records_count": 3651,
+        "records_count": 3653,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -83131,12 +83131,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 236075.3027487458,
         "collateral_up": 236552.68216027596,
-        "debt": 128560.0466080231,
+        "debt": 128560.04660802681,
         "price": 0.693245557690902,
         "tvl": 163989.0960674792,
-        "records_count": 3690,
+        "records_count": 3692,
         "first_dt": "2025-09-22T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -83530,9 +83530,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 100976.03857028495,
         "price": 0.6410410643627056,
         "tvl": 136024.67160564123,
-        "records_count": 3656,
+        "records_count": 3658,
         "first_dt": "2025-09-25T20:59:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -83782,9 +83782,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 90885.3817563701,
         "price": 1.2266067963087388,
         "tvl": 100717.31555565319,
-        "records_count": 287,
+        "records_count": 289,
         "first_dt": "2026-11-22T03:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84049,12 +84049,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "SQUID",
         "collateral": 1789252.2091497073,
         "collateral_up": 2476812.804192877,
-        "debt": 85706.44088882778,
+        "debt": 85706.44088883024,
         "price": 0.017281051568461953,
         "tvl": 42801.929794683965,
-        "records_count": 6213,
+        "records_count": 6215,
         "first_dt": "2025-06-22T19:59:13Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -84121,12 +84121,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 107966.99801773706,
         "collateral_up": 119053.91320939307,
-        "debt": 84746.62640066019,
+        "debt": 84746.62640066263,
         "price": 0.5856338700894965,
         "tvl": 69722.00394211589,
-        "records_count": 3643,
+        "records_count": 3645,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84250,9 +84250,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 73376.27725911095,
         "price": 0.2822472737181272,
         "tvl": 154275.97714525266,
-        "records_count": 2170,
+        "records_count": 2172,
         "first_dt": "2026-02-02T03:56:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84502,9 +84502,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 64125.14841774106,
         "price": 3.84713434,
         "tvl": 113042.67211995147,
-        "records_count": 4339,
+        "records_count": 4341,
         "first_dt": "2025-07-19T18:20:39Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -84535,12 +84535,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 66072.64239656724,
         "collateral_up": 78446.83634415116,
-        "debt": 64072.613211469165,
+        "debt": 64072.61321147101,
         "price": 0.6040529475445696,
         "tvl": 47386.04271923098,
-        "records_count": 3649,
+        "records_count": 3651,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84571,12 +84571,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sDOLA",
         "collateral": 41043.930796631,
         "collateral_up": 41471.79317079058,
-        "debt": 62385.79764403491,
+        "debt": 62385.79764403671,
         "price": 1.4296276779693218,
         "tvl": 59289.223371981316,
-        "records_count": 2421,
+        "records_count": 2423,
         "first_dt": "2026-03-22T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84787,12 +84787,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 48057.8328825489,
         "collateral_up": 60556.597321094334,
-        "debt": 56419.53034212807,
+        "debt": 56419.53034212969,
         "price": 0.634841059210414,
         "tvl": 38443.814385502046,
-        "records_count": 3651,
+        "records_count": 3653,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84877,12 +84877,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "UwU",
         "collateral": 5547.792777270652,
         "collateral_up": 8820.455936259335,
-        "debt": 54173.216520433336,
+        "debt": 54173.2165204349,
         "price": 1.0392721597827568,
         "tvl": 9166.854291144877,
-        "records_count": 8008,
+        "records_count": 8010,
         "first_dt": "2024-07-02T11:58:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -84913,12 +84913,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 6144.495698720752,
         "collateral_up": 8644.144298774612,
-        "debt": 54135.36590156861,
+        "debt": 54135.36590157018,
         "price": 1.74355038,
         "tvl": 15071.501076903309,
-        "records_count": 4333,
+        "records_count": 4335,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -84949,12 +84949,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 25197.50305030382,
         "collateral_up": 26985.67007603059,
-        "debt": 53499.527309059165,
+        "debt": 53499.52730906071,
         "price": 1.71276651,
         "tvl": 46220.15195613435,
-        "records_count": 4246,
+        "records_count": 4248,
         "first_dt": "2025-02-03T03:59:49Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -85669,12 +85669,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 111434.0329953048,
         "collateral_up": 117124.17793976977,
-        "debt": 43445.457319837966,
+        "debt": 43445.45731983922,
         "price": 0.3251867991968547,
         "tvl": 38087.236532796596,
-        "records_count": 4550,
+        "records_count": 4552,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -86731,12 +86731,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "SQUID",
         "collateral": 726633.4151615478,
         "collateral_up": 1057903.1512990142,
-        "debt": 32799.86113036134,
+        "debt": 32799.86113036229,
         "price": 0.007009932013301122,
         "tvl": 7415.8291672631,
-        "records_count": 5053,
+        "records_count": 5055,
         "first_dt": "2025-06-22T19:59:13Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -87325,12 +87325,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "FXN",
         "collateral": 3.329213435212e-06,
         "collateral_up": 2.9570399421662903,
-        "debt": 27887.537966827662,
+        "debt": 27887.537966828466,
         "price": 108.63328713593032,
         "tvl": 321.2329691097654,
-        "records_count": 5649,
+        "records_count": 5651,
         "first_dt": "2025-09-04T02:32:45Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -87469,12 +87469,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 25970.944164665914,
         "collateral_up": 29624.960097599927,
-        "debt": 26289.95477233412,
+        "debt": 26289.95477233488,
         "price": 0.634841059210414,
         "tvl": 18807.141047426587,
-        "records_count": 3651,
+        "records_count": 3653,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -87868,9 +87868,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 23234.947298082738,
         "price": 0.7099037153864038,
         "tvl": 31433.459208477194,
-        "records_count": 3714,
+        "records_count": 3716,
         "first_dt": "2025-09-22T06:28:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -88351,12 +88351,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 29568.324858679156,
         "collateral_up": 31105.782220439658,
-        "debt": 21141.87725391334,
+        "debt": 21141.877253913946,
         "price": 0.5656516921579808,
         "tvl": 17595.038348889328,
-        "records_count": 3631,
+        "records_count": 3633,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -88444,9 +88444,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 20809.6317559638,
         "price": 0.15138445678256612,
         "tvl": 35028.38028484953,
-        "records_count": 166,
+        "records_count": 168,
         "first_dt": "2026-12-04T11:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -88801,12 +88801,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00685862,
         "collateral_up": 7.933986e-12,
-        "debt": 18771.37262541139,
+        "debt": 18771.37262541193,
         "price": 76774.76209023464,
         "tvl": 526.5689187673252,
-        "records_count": 3034,
+        "records_count": 3036,
         "first_dt": "2025-10-31T00:00:09Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -89308,9 +89308,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 16434.194673160437,
         "price": 0.24106790837393297,
         "tvl": 24048.120039267502,
-        "records_count": 1347,
+        "records_count": 1349,
         "first_dt": "2026-02-05T22:39:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -89323,12 +89323,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "SQUID",
         "collateral": 124526.64645854008,
         "collateral_up": 389123.40442539833,
-        "debt": 16237.578262751587,
+        "debt": 16237.578262752055,
         "price": 0.014635905121840723,
         "tvl": 5695.1732278577865,
-        "records_count": 6146,
+        "records_count": 6148,
         "first_dt": "2025-06-22T19:59:13Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -89953,12 +89953,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 11743.532545727969,
         "collateral_up": 14797.761963940986,
-        "debt": 13721.890324519441,
+        "debt": 13721.890324519838,
         "price": 0.634841059210414,
         "tvl": 9394.226879131871,
-        "records_count": 3651,
+        "records_count": 3653,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -90457,12 +90457,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00432183,
         "collateral_up": 4.999455e-12,
-        "debt": 11829.146247392895,
+        "debt": 11829.146247393233,
         "price": 76774.76209023464,
         "tvl": 331.80747004443873,
-        "records_count": 3034,
+        "records_count": 3036,
         "first_dt": "2025-10-31T00:00:09Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -90496,9 +90496,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 11707.75285648207,
         "price": 0.14655744112780875,
         "tvl": 17469.311925272144,
-        "records_count": 162,
+        "records_count": 164,
         "first_dt": "2026-12-04T15:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -90637,12 +90637,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.06670746,
         "collateral_up": 1.0317233e-11,
-        "debt": 11351.399582290804,
+        "debt": 11351.399582291131,
         "price": 76774.76209023464,
         "tvl": 5121.449371143844,
-        "records_count": 3801,
+        "records_count": 3803,
         "first_dt": "2025-10-30T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -90691,12 +90691,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 91174.60969212235,
         "collateral_up": 99847.68809960382,
-        "debt": 11194.905537725524,
+        "debt": 11195.884037587157,
         "price": 0.14996516245359767,
         "tvl": 14973.67476647324,
-        "records_count": 195,
+        "records_count": 197,
         "first_dt": "2026-12-04T15:59:51Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -91249,12 +91249,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.05357932,
         "collateral_up": 8.865642e-12,
-        "debt": 9847.238166376479,
+        "debt": 9847.238166376763,
         "price": 76774.76209023464,
         "tvl": 4113.539545956551,
-        "records_count": 3976,
+        "records_count": 3978,
         "first_dt": "2025-10-30T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -91357,12 +91357,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 13828.341724014233,
         "collateral_up": 14547.370816333107,
-        "debt": 9666.4339213933,
+        "debt": 9666.433921393578,
         "price": 0.5656516921579808,
         "tvl": 8228.74491870845,
-        "records_count": 3631,
+        "records_count": 3633,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -91504,9 +91504,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 9372.791118721709,
         "price": 2.48926888,
         "tvl": 15004.176392247733,
-        "records_count": 4319,
+        "records_count": 4321,
         "first_dt": "2025-09-22T08:00:19Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -91825,12 +91825,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.08992546,
         "collateral_up": 1.0566901e-11,
-        "debt": 8561.55156999114,
+        "debt": 8561.551569991387,
         "price": 92483.98460109804,
         "tvl": 8316.664857886657,
-        "records_count": 4280,
+        "records_count": 4282,
         "first_dt": "2025-10-30T16:00:19Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -91843,12 +91843,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.08992546,
         "collateral_up": 1.0566901e-11,
-        "debt": 8561.551511430327,
+        "debt": 8561.551511430574,
         "price": 92483.98460109804,
         "tvl": 8316.664857886657,
-        "records_count": 4280,
+        "records_count": 4282,
         "first_dt": "2025-10-30T16:00:19Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -91879,12 +91879,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 0.27177461,
         "collateral_up": 2.7399543e-11,
-        "debt": 8544.070860256792,
+        "debt": 8544.615333019947,
         "price": 48040.48586290745,
         "tvl": 13056.184309602188,
-        "records_count": 112,
+        "records_count": 114,
         "first_dt": "2026-12-04T23:59:58Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -93157,12 +93157,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 8888.575807253801,
         "collateral_up": 9350.753031555276,
-        "debt": 6203.040137407307,
+        "debt": 6203.040137407485,
         "price": 0.5656516921579808,
         "tvl": 5289.269275250611,
-        "records_count": 3631,
+        "records_count": 3633,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -93229,12 +93229,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 2729.9173040096503,
         "collateral_up": 3414.159622669132,
-        "debt": 6040.1481067669465,
+        "debt": 6040.148106767119,
         "price": 0.5138151704095226,
         "tvl": 1754.2470083270516,
-        "records_count": 4699,
+        "records_count": 4701,
         "first_dt": "2025-10-10T23:59:13Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -93589,12 +93589,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 10657.383070463875,
         "collateral_up": 10755.107600594736,
-        "debt": 5621.426812723601,
+        "debt": 5621.426812723763,
         "price": 0.6699200904314977,
         "tvl": 7205.062656390914,
-        "records_count": 3671,
+        "records_count": 3673,
         "first_dt": "2025-09-24T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -93805,12 +93805,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 9478.592756887274,
         "collateral_up": 9497.476725032295,
-        "debt": 5184.860798612057,
+        "debt": 5184.860798612207,
         "price": 0.693245557690902,
         "tvl": 6584.083548901375,
-        "records_count": 3696,
+        "records_count": 3698,
         "first_dt": "2025-09-22T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -93916,9 +93916,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 5111.745911803975,
         "price": 51367.89867620855,
         "tvl": 5465.326105579215,
-        "records_count": 170,
+        "records_count": 172,
         "first_dt": "2026-12-04T07:59:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -94867,12 +94867,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.04817836,
         "collateral_up": 5.108907e-12,
-        "debt": 4012.426552369036,
+        "debt": 4012.4265523691515,
         "price": 82450.82622517087,
         "tvl": 3972.345588173723,
-        "records_count": 4243,
+        "records_count": 4245,
         "first_dt": "2025-10-30T16:00:19Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -94978,9 +94978,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 3920.786878501813,
         "price": 2601.4950925703047,
         "tvl": 6008.315923639365,
-        "records_count": 398,
+        "records_count": 400,
         "first_dt": "2026-11-10T19:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -95029,12 +95029,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 857.5708766112923,
         "collateral_up": 1046.7077193203274,
-        "debt": 3857.045561444615,
+        "debt": 3857.045561444726,
         "price": 1.69750944,
         "tvl": 1776.7962344671262,
-        "records_count": 4330,
+        "records_count": 4332,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -95065,12 +95065,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 924.0410190879296,
         "collateral_up": 1110.6481815596353,
-        "debt": 3735.3325033252563,
+        "debt": 3735.3325033253645,
         "price": 1.6110304,
         "tvl": 1789.287984197292,
-        "records_count": 4328,
+        "records_count": 4330,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -95101,12 +95101,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 4433.537794561452,
         "collateral_up": 4773.055393385303,
-        "debt": 3690.3484355707883,
+        "debt": 3690.3484355708947,
         "price": 0.6040529475445696,
         "tvl": 2883.1781791678977,
-        "records_count": 3649,
+        "records_count": 3651,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -95374,9 +95374,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 3492.486973731913,
         "price": 0.31921104316652366,
         "tvl": 6073.668201748126,
-        "records_count": 2988,
+        "records_count": 2990,
         "first_dt": "2026-02-02T03:59:29Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -95623,12 +95623,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 1516.7401720428006,
         "collateral_up": 1624.3772167462985,
-        "debt": 3281.072036581853,
+        "debt": 3281.072036581947,
         "price": 1.29743602,
         "tvl": 2107.5255110739945,
-        "records_count": 4200,
+        "records_count": 4202,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -96433,12 +96433,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 4988.061604941131,
         "collateral_up": 5033.80041092978,
-        "debt": 2671.587269730941,
+        "debt": 2671.5872697310183,
         "price": 0.6699200904314977,
         "tvl": 3372.2440265041882,
-        "records_count": 3671,
+        "records_count": 3673,
         "first_dt": "2025-09-24T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -96721,12 +96721,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 3005.5283215347135,
         "collateral_up": 3235.6898327721487,
-        "debt": 2488.4544142374716,
+        "debt": 2488.4544142375435,
         "price": 0.6040529475445696,
         "tvl": 1954.527980826012,
-        "records_count": 3649,
+        "records_count": 3651,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -96739,12 +96739,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 4652.486524632986,
         "collateral_up": 4695.14822277725,
-        "debt": 2488.4470045773014,
+        "debt": 2488.447004577373,
         "price": 0.6699200904314977,
         "tvl": 3145.3741219922213,
-        "records_count": 3671,
+        "records_count": 3673,
         "first_dt": "2025-09-24T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -96883,12 +96883,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "SQUID",
         "collateral": 84475.30787150167,
         "collateral_up": 84503.48547713917,
-        "debt": 2397.1702500115503,
+        "debt": 2397.1702500116194,
         "price": 0.008570668800159142,
         "tvl": 724.2513864836178,
-        "records_count": 5473,
+        "records_count": 5475,
         "first_dt": "2025-08-26T03:59:21Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -97243,12 +97243,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 4394.832728951657,
         "collateral_up": 4612.494190410262,
-        "debt": 2127.7650520118527,
+        "debt": 2127.765052011914,
         "price": 0.36050744614271385,
         "tvl": 1662.838500932908,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -97261,12 +97261,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 5138.874401712497,
         "collateral_up": 5377.876624977045,
-        "debt": 2119.621807666932,
+        "debt": 2119.621807666993,
         "price": 0.33781114889442426,
         "tvl": 1816.7066812959645,
-        "records_count": 4577,
+        "records_count": 4579,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -97279,12 +97279,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 0.05505263,
         "collateral_up": 5.505265e-12,
-        "debt": 2098.085394672343,
+        "debt": 2098.0995232848163,
         "price": 50602.04715741334,
         "tvl": 2785.7757793996284,
-        "records_count": 183,
+        "records_count": 185,
         "first_dt": "2026-12-05T15:59:52Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -97783,12 +97783,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 867.2344642577118,
         "collateral_up": 928.7786605006312,
-        "debt": 1915.3137207018656,
+        "debt": 1915.313720701921,
         "price": 1.29743602,
         "tvl": 1205.03088874087,
-        "records_count": 4200,
+        "records_count": 4202,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -97963,12 +97963,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.45317977946939564,
         "collateral_up": 0.47181170801943073,
-        "debt": 1784.0040364434553,
+        "debt": 1784.0198522639694,
         "price": 4267.326537998634,
         "tvl": 2013.3746225697798,
-        "records_count": 5272,
+        "records_count": 5274,
         "first_dt": "2025-09-24T07:58:08Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98179,12 +98179,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 632.659088163208,
         "collateral_up": 707.1137659088444,
-        "debt": 1681.6751853255137,
+        "debt": 1681.675185325562,
         "price": 1.435574,
         "tvl": 1015.1141373808233,
-        "records_count": 4282,
+        "records_count": 4284,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -98647,12 +98647,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.01316505,
         "collateral_up": 1.469582e-12,
-        "debt": 1491.910605665981,
+        "debt": 1491.910605666024,
         "price": 92483.98460109804,
         "tvl": 1217.5562814726857,
-        "records_count": 4446,
+        "records_count": 4448,
         "first_dt": "2025-11-03T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98701,12 +98701,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00383209,
         "collateral_up": 6.15902e-13,
-        "debt": 1474.6217071880997,
+        "debt": 1474.6217071881422,
         "price": 66613.90356922004,
         "tvl": 255.27047372857243,
-        "records_count": 2712,
+        "records_count": 2714,
         "first_dt": "2025-10-31T00:00:09Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98719,12 +98719,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00046709,
         "collateral_up": 1.193487e-12,
-        "debt": 1468.5633149487942,
+        "debt": 1468.5633149488367,
         "price": 76774.76209023464,
         "tvl": 35.8607236247277,
-        "records_count": 2860,
+        "records_count": 2862,
         "first_dt": "2025-11-03T08:00:03Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98737,12 +98737,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00046668,
         "collateral_up": 1.192437e-12,
-        "debt": 1468.5631446713776,
+        "debt": 1468.5631446714199,
         "price": 76774.76209023464,
         "tvl": 35.829245972270705,
-        "records_count": 2860,
+        "records_count": 2862,
         "first_dt": "2025-11-03T08:00:03Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98755,12 +98755,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00046627,
         "collateral_up": 1.191389e-12,
-        "debt": 1468.5627753219399,
+        "debt": 1468.562775321982,
         "price": 76774.76209023464,
         "tvl": 35.797768319813706,
-        "records_count": 2860,
+        "records_count": 2862,
         "first_dt": "2025-11-03T08:00:03Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98773,12 +98773,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00328132,
         "collateral_up": 1.314355e-12,
-        "debt": 1468.5477938278273,
+        "debt": 1468.5477938278696,
         "price": 66613.90356922004,
         "tvl": 218.5815340597531,
-        "records_count": 2375,
+        "records_count": 2377,
         "first_dt": "2025-11-03T08:00:03Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -98920,9 +98920,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1401.032951690353,
         "price": 1930.531391454242,
         "tvl": 1726.9294586962974,
-        "records_count": 548,
+        "records_count": 550,
         "first_dt": "2026-06-05T07:59:47Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -99190,9 +99190,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1247.106380792571,
         "price": 2503.7662891572095,
         "tvl": 1578.7756369617887,
-        "records_count": 1075,
+        "records_count": 1077,
         "first_dt": "2026-06-05T07:59:47Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -99205,12 +99205,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 17658.722762373265,
         "collateral_up": 17711.85167270082,
-        "debt": 1235.3988851813883,
+        "debt": 1235.3988851814238,
         "price": 0.21092021738537817,
         "tvl": 3735.787605103631,
-        "records_count": 373,
+        "records_count": 375,
         "first_dt": "2026-06-05T07:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -100105,12 +100105,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 334.85343179678256,
         "collateral_up": 374.2607600449753,
-        "debt": 907.0509982377386,
+        "debt": 907.0509982377647,
         "price": 1.435574,
         "tvl": 537.2790163408054,
-        "records_count": 4282,
+        "records_count": 4284,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -100429,12 +100429,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstUSR",
         "collateral": 7309.861033800668,
         "collateral_up": 1085.0857597783443,
-        "debt": 842.1126345420927,
+        "debt": 842.112634542117,
         "price": 0.9105276040495696,
         "tvl": 6655.830253041832,
-        "records_count": 2421,
+        "records_count": 2423,
         "first_dt": "2026-03-22T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -100468,9 +100468,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 830.3715318461642,
         "price": 1576.0761095480902,
         "tvl": 1335.3894197698526,
-        "records_count": 160,
+        "records_count": 162,
         "first_dt": "2026-12-04T23:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -100843,12 +100843,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxUSD",
         "collateral": 652.2954848997541,
         "collateral_up": 651.1633724688458,
-        "debt": 780.3022387119033,
+        "debt": 780.305089936854,
         "price": 1.2262374015474324,
         "tvl": 799.8691204445969,
-        "records_count": 1390,
+        "records_count": 1392,
         "first_dt": "2026-08-17T19:59:53Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -101275,12 +101275,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 2373.5226883045107,
         "collateral_up": 2759.981185625511,
-        "debt": 667.3757375075284,
+        "debt": 667.4340700289245,
         "price": 0.30737491230173536,
         "tvl": 848.348974886081,
-        "records_count": 618,
+        "records_count": 620,
         "first_dt": "2026-10-29T23:59:58Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -101293,12 +101293,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 797.1971351658664,
         "collateral_up": 813.8836827819887,
-        "debt": 666.370171285041,
+        "debt": 666.3701712850602,
         "price": 0.4686617167961223,
         "tvl": 381.4361240449574,
-        "records_count": 4657,
+        "records_count": 4659,
         "first_dt": "2025-10-11T19:59:41Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -101347,12 +101347,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 10135.174658404556,
         "collateral_up": 10143.08397306108,
-        "debt": 654.0686868190799,
+        "debt": 654.0686868190986,
         "price": 0.17146130673792886,
         "tvl": 1739.146432373596,
-        "records_count": 198,
+        "records_count": 200,
         "first_dt": "2026-11-21T11:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -101404,9 +101404,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 651.4585852144323,
         "price": 2128.358601253346,
         "tvl": 732.8239375790529,
-        "records_count": 486,
+        "records_count": 488,
         "first_dt": "2026-11-09T11:59:53Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -101473,12 +101473,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "SQUID",
         "collateral": 13219.065275332754,
         "collateral_up": 17172.352873421194,
-        "debt": 622.0786437408375,
+        "debt": 622.0786437408553,
         "price": 0.008978976360089649,
         "tvl": 154.19015049756646,
-        "records_count": 5655,
+        "records_count": 5657,
         "first_dt": "2025-06-22T19:59:13Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -102283,12 +102283,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 367.6212542109914,
         "collateral_up": 381.80422959825523,
-        "debt": 466.6286825913509,
+        "debt": 466.6286825913644,
         "price": 0.5053896540532338,
         "tvl": 192.95990751272365,
-        "records_count": 4697,
+        "records_count": 4699,
         "first_dt": "2025-10-11T03:59:59Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -102679,12 +102679,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 863.1616843880619,
         "collateral_up": 921.7971727607666,
-        "debt": 401.34263280995134,
+        "debt": 401.34263280996294,
         "price": 0.34567137643315976,
         "tvl": 318.6388975004093,
-        "records_count": 4590,
+        "records_count": 4592,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -102877,12 +102877,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 453.4430237910612,
         "collateral_up": 488.167411802328,
-        "debt": 369.90693816948914,
+        "debt": 369.90693816949977,
         "price": 0.6040529475445696,
         "tvl": 294.87896399439995,
-        "records_count": 3649,
+        "records_count": 3651,
         "first_dt": "2025-10-11T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -103021,12 +103021,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wS",
         "collateral": 1406.019055318319,
         "collateral_up": 1170.5007280311684,
-        "debt": 341.6465162505487,
+        "debt": 341.71117211360024,
         "price": 0.18271758537974875,
         "tvl": 256.90440678567865,
-        "records_count": 4302,
+        "records_count": 4304,
         "first_dt": "2025-10-23T08:00:01Z",
-        "last_dt": "2026-12-20T20:00:04Z"
+        "last_dt": "2026-12-21T00:00:00Z"
       },
       {
         "platform": "LlamaLend",
@@ -103183,12 +103183,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 183.48342719445156,
         "collateral_up": 209.77524067900112,
-        "debt": 318.47348459375684,
+        "debt": 318.473484593766,
         "price": 0.5138151704095226,
         "tvl": 107.78570103717958,
-        "records_count": 4699,
+        "records_count": 4701,
         "first_dt": "2025-10-10T23:59:13Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -103489,12 +103489,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 0.00014976,
         "collateral_up": 1.12589e-13,
-        "debt": 278.88982738368736,
+        "debt": 278.88982738369543,
         "price": 76774.76209023464,
         "tvl": 11.49778837063354,
-        "records_count": 2920,
+        "records_count": 2922,
         "first_dt": "2025-10-31T00:00:09Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -104029,12 +104029,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sDOLA",
         "collateral": 150.68653607768795,
         "collateral_up": 150.7149798868808,
-        "debt": 210.24145839249096,
+        "debt": 210.24606978755372,
         "price": 1.4293853507843914,
         "tvl": 215.42978439407162,
-        "records_count": 661,
+        "records_count": 663,
         "first_dt": "2026-10-02T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -104497,12 +104497,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 62.124546741652765,
         "collateral_up": 90.82519210828809,
-        "debt": 173.22392422113353,
+        "debt": 173.22392422113853,
         "price": 0.5138151704095226,
         "tvl": 46.667361560597676,
-        "records_count": 4699,
+        "records_count": 4701,
         "first_dt": "2025-10-10T23:59:13Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -104605,12 +104605,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 1274.620902369305,
         "collateral_up": 1285.8357553424028,
-        "debt": 159.58420845654192,
+        "debt": 159.59815704461775,
         "price": 0.30737491230173536,
         "tvl": 395.2336525328067,
-        "records_count": 620,
+        "records_count": 622,
         "first_dt": "2026-09-16T15:59:54Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -105634,9 +105634,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 92.72740314034813,
         "price": 2.04417472,
         "tvl": 140.48338180501895,
-        "records_count": 4339,
+        "records_count": 4341,
         "first_dt": "2025-09-26T08:00:07Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -105721,12 +105721,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 33.39033568209759,
         "collateral_up": 37.31988752058768,
-        "debt": 90.4353256579076,
+        "debt": 90.4353256579102,
         "price": 1.435574,
         "tvl": 53.575460207480134,
-        "records_count": 4282,
+        "records_count": 4284,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -105976,9 +105976,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 73.15882361409895,
         "price": 54222.40857759863,
         "tvl": 70.56124695428643,
-        "records_count": 210,
+        "records_count": 212,
         "first_dt": "2026-12-03T11:59:49Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -106189,12 +106189,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 23.86575871157134,
         "collateral_up": 25.940162286513985,
-        "debt": 56.107403535705934,
+        "debt": 56.10740353570755,
         "price": 1.35924936,
         "tvl": 35.25914898624027,
-        "records_count": 4230,
+        "records_count": 4232,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -106801,12 +106801,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.008021334267941427,
         "collateral_up": 0.00828093358776471,
-        "debt": 31.61472468847503,
+        "debt": 31.615248731259882,
         "price": 4590.633803887806,
         "tvl": 38.0147336557426,
-        "records_count": 3732,
+        "records_count": 3734,
         "first_dt": "2025-09-22T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -107215,12 +107215,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxUSD",
         "collateral": 16.016707390999073,
         "collateral_up": 16.00076844613572,
-        "debt": 19.101446066652535,
+        "debt": 19.101515863350425,
         "price": 1.2262374015474324,
         "tvl": 19.64028565248426,
-        "records_count": 1081,
+        "records_count": 1083,
         "first_dt": "2026-09-14T12:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -107323,12 +107323,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxUSD",
         "collateral": 12.89805465629835,
         "collateral_up": 12.87566902225832,
-        "debt": 15.39193515076257,
+        "debt": 15.391991392904862,
         "price": 1.2262374015474324,
         "tvl": 15.81607702675605,
-        "records_count": 1390,
+        "records_count": 1392,
         "first_dt": "2026-08-17T19:59:53Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -107521,12 +107521,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 7.534123319958481,
         "collateral_up": 7.5345687119272196,
-        "debt": 11.294487151372804,
+        "debt": 11.294487151373128,
         "price": 2.73271953,
         "tvl": 20.589863069210455,
-        "records_count": 4413,
+        "records_count": 4415,
         "first_dt": "2025-06-26T12:00:29Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -107593,12 +107593,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 15.447151467636921,
         "collateral_up": 18.99365878812514,
-        "debt": 10.591793481252957,
+        "debt": 10.591793481253262,
         "price": 0.36050744614271385,
         "tvl": 6.847355422613107,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -107809,12 +107809,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "dlcBTC",
         "collateral": 5.377e-05,
         "collateral_up": 5.82e-15,
-        "debt": 8.432688457192203,
+        "debt": 8.432688457192445,
         "price": 106326.69269604652,
         "tvl": 5.717186266266421,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-10T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -107899,12 +107899,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.002669541268530839,
         "collateral_up": 0.002876210812061096,
-        "debt": 7.30803088541655,
+        "debt": 7.308152022668091,
         "price": 2750.6115782796337,
         "tvl": 7.911338761228318,
-        "records_count": 3518,
+        "records_count": 3520,
         "first_dt": "2025-02-25T07:58:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108151,12 +108151,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.001573159272211846,
         "collateral_up": 0.001836955359397538,
-        "debt": 4.134104368584096,
+        "debt": 4.134172895119992,
         "price": 2580.071646663337,
         "tvl": 4.739476438967848,
-        "records_count": 2714,
+        "records_count": 2716,
         "first_dt": "2026-01-31T19:54:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108277,12 +108277,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000963089219564248,
         "collateral_up": 0.000990866737013052,
-        "debt": 3.5703161958273917,
+        "debt": 3.5703753770621005,
         "price": 3793.2062735919712,
         "tvl": 3.758561923131514,
-        "records_count": 3513,
+        "records_count": 3515,
         "first_dt": "2025-10-30T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108331,12 +108331,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "USDe",
         "collateral": 2.079443233943045,
         "collateral_up": 2.9674587720151213,
-        "debt": 3.1295827434441645,
+        "debt": 3.130404829422495,
         "price": 1.0004108759493344,
         "tvl": 2.9686780294551838,
-        "records_count": 519,
+        "records_count": 521,
         "first_dt": "2026-10-29T03:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108493,12 +108493,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 2.804e-05,
         "collateral_up": 2.808e-15,
-        "debt": 2.1084046549688598,
+        "debt": 2.1085390135114226,
         "price": 84527.287350515,
         "tvl": 2.3701451373084406,
-        "records_count": 3748,
+        "records_count": 3750,
         "first_dt": "2026-01-30T03:59:51Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -108727,12 +108727,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000473415862275905,
         "collateral_up": 0.000499828510002449,
-        "debt": 1.4634995609616812,
+        "debt": 1.4635238197965472,
         "price": 3337.5354787943425,
         "tvl": 1.6681953854460865,
-        "records_count": 3363,
+        "records_count": 3365,
         "first_dt": "2025-11-15T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108745,12 +108745,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000410053511134861,
         "collateral_up": 0.000413727810581484,
-        "debt": 1.3972413561617396,
+        "debt": 1.3973246294298725,
         "price": 3709.150005368457,
         "tvl": 1.5345785108393915,
-        "records_count": 4451,
+        "records_count": 4453,
         "first_dt": "2025-11-03T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -108799,12 +108799,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 0.003964328249578555,
         "collateral_up": 0.004125849056542244,
-        "debt": 1.2994698206195388,
+        "debt": 1.2995648153233987,
         "price": 4110.554549638358,
         "tvl": 16.95952761049085,
-        "records_count": 3177,
+        "records_count": 3179,
         "first_dt": "2025-12-29T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108835,12 +108835,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 9.837638812248988,
         "collateral_up": 9.99824913331143,
-        "debt": 1.232775081881093,
+        "debt": 1.2327750818811283,
         "price": 0.1637252478703591,
         "tvl": 1.6369658176210171,
-        "records_count": 175,
+        "records_count": 177,
         "first_dt": "2026-12-03T07:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108853,12 +108853,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 1.9947085879240722,
         "collateral_up": 2.0932388313937733,
-        "debt": 1.2085554721319691,
+        "debt": 1.2085554721320038,
         "price": 0.8437782629817098,
         "tvl": 1.766229425159302,
-        "records_count": 4123,
+        "records_count": 4125,
         "first_dt": "2025-05-08T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -108943,12 +108943,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WFRAX",
         "collateral": 0.31367837679828836,
         "collateral_up": 0.3820366745066863,
-        "debt": 1.1310638158553998,
+        "debt": 1.1310638158554323,
         "price": 1.49108946,
         "tvl": 0.5696508586903707,
-        "records_count": 4315,
+        "records_count": 4317,
         "first_dt": "2025-10-11T00:00:01Z",
-        "last_dt": "2026-12-20T20:00:01Z"
+        "last_dt": "2026-12-21T00:00:09Z"
       },
       {
         "platform": "LlamaLend",
@@ -108997,12 +108997,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.282e-05,
         "collateral_up": 1.348e-15,
-        "debt": 1.098302943302526,
+        "debt": 1.0983255048121272,
         "price": 90285.49099994608,
         "tvl": 1.1574599946193087,
-        "records_count": 3229,
+        "records_count": 3231,
         "first_dt": "2025-11-19T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109051,12 +109051,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000483999351220661,
         "collateral_up": 0.000500043688655231,
-        "debt": 1.051588130360596,
+        "debt": 1.0516508032695813,
         "price": 2568.7362126571034,
         "tvl": 1.2844803309593258,
-        "records_count": 3293,
+        "records_count": 3295,
         "first_dt": "2026-02-01T15:59:55Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109087,12 +109087,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 1.1489105908375163,
         "collateral_up": 1.5523487612082838,
-        "debt": 1.038483506376721,
+        "debt": 1.0384835063767508,
         "price": 0.36050744614271385,
         "tvl": 0.5596332874260039,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109249,12 +109249,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.08187209342736962,
         "collateral_up": 0.4426907619723529,
-        "debt": 0.9003755417940624,
+        "debt": 0.9003755417940883,
         "price": 1.1116013250045285,
         "tvl": 0.4920956375757318,
-        "records_count": 5983,
+        "records_count": 5985,
         "first_dt": "2024-12-20T11:58:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109339,12 +109339,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 1.4410075167341994,
         "collateral_up": 1.4570995073027782,
-        "debt": 0.7328633420677397,
+        "debt": 0.7328633420677607,
         "price": 0.7911994739458102,
         "tvl": 1.1528563636646574,
-        "records_count": 3838,
+        "records_count": 3840,
         "first_dt": "2025-06-13T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109465,12 +109465,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.9989931772240371,
         "collateral_up": 0.99987144665408,
-        "debt": 0.5354561883646638,
+        "debt": 0.5354561883646792,
         "price": 0.7911994739458102,
         "tvl": 0.7910977626061444,
-        "records_count": 3876,
+        "records_count": 3878,
         "first_dt": "2025-06-12T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109519,12 +109519,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000204553484938912,
         "collateral_up": 0.000206174959223609,
-        "debt": 0.4052352131493581,
+        "debt": 0.40525936449616207,
         "price": 2081.9887142824623,
         "tvl": 0.42925393827120084,
-        "records_count": 1367,
+        "records_count": 1369,
         "first_dt": "2026-02-24T03:59:52Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109645,12 +109645,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000104717121102588,
         "collateral_up": 0.000104983262941069,
-        "debt": 0.23148191835059198,
+        "debt": 0.23148575537369848,
         "price": 2499.27577285958,
         "tvl": 0.2623821256243607,
-        "records_count": 680,
+        "records_count": 682,
         "first_dt": "2026-08-28T19:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109753,12 +109753,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.0,
         "collateral_up": 0.07459531167783964,
-        "debt": 0.17560765947805043,
+        "debt": 0.17560765947805548,
         "price": 1.1116013250045285,
         "tvl": 0.08292024730021232,
-        "records_count": 5983,
+        "records_count": 5985,
         "first_dt": "2024-12-20T11:58:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109771,12 +109771,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.2522623190956488,
         "collateral_up": 0.2522943741743227,
-        "debt": 0.13980348778467605,
+        "debt": 0.13980348778468007,
         "price": 0.8437782629817098,
         "tvl": 0.21288050880086756,
-        "records_count": 4107,
+        "records_count": 4109,
         "first_dt": "2025-05-08T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109789,12 +109789,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.55e-06,
         "collateral_up": 1.86e-16,
-        "debt": 0.12649974370759862,
+        "debt": 0.12650622288234553,
         "price": 86753.02984558522,
         "tvl": 0.1344671962606571,
-        "records_count": 2203,
+        "records_count": 2205,
         "first_dt": "2026-02-05T23:59:31Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -109897,12 +109897,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.37e-06,
         "collateral_up": 1.45e-16,
-        "debt": 0.09055907117289258,
+        "debt": 0.09056093145139424,
         "price": 78591.12165288022,
         "tvl": 0.1076698366644459,
-        "records_count": 1546,
+        "records_count": 1548,
         "first_dt": "2026-02-05T15:43:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109915,12 +109915,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 3.8284944014521e-05,
         "collateral_up": 4.13007576083e-05,
-        "debt": 0.08866091448485193,
+        "debt": 0.08866619852835111,
         "price": 2774.277441683247,
         "tvl": 0.11457976015713443,
-        "records_count": 3857,
+        "records_count": 3859,
         "first_dt": "2026-01-31T11:58:59Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109933,12 +109933,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 9.1e-07,
         "collateral_up": 1e-16,
-        "debt": 0.07685029561261422,
+        "debt": 0.07685187428331967,
         "price": 93494.90322371016,
         "tvl": 0.08508036193357625,
-        "records_count": 2960,
+        "records_count": 2962,
         "first_dt": "2025-04-06T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -109951,12 +109951,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 2.5363819107053e-05,
         "collateral_up": 3.102862029885e-05,
-        "debt": 0.07040815222383609,
+        "debt": 0.07041234843296848,
         "price": 2774.277441683247,
         "tvl": 0.08608200134165445,
-        "records_count": 3857,
+        "records_count": 3859,
         "first_dt": "2026-01-31T11:58:59Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109969,12 +109969,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.2538964350997817,
         "collateral_up": 0.2639717914699879,
-        "debt": 0.06653657670674548,
+        "debt": 0.0665423923905743,
         "price": 0.4028569784603815,
         "tvl": 0.10634287831037323,
-        "records_count": 3854,
+        "records_count": 3856,
         "first_dt": "2026-01-31T19:58:46Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -109987,12 +109987,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.03e-06,
         "collateral_up": 1.16e-16,
-        "debt": 0.05331621385267278,
+        "debt": 0.053317309082616456,
         "price": 49120.52745059803,
         "tvl": 0.050594143274115974,
-        "records_count": 154,
+        "records_count": 156,
         "first_dt": "2026-12-04T23:59:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110023,12 +110023,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 7.993567046687e-06,
         "collateral_up": 1.0798755543359e-05,
-        "debt": 0.029139099381510013,
+        "debt": 0.029139357709830095,
         "price": 3395.3887383930487,
         "tvl": 0.036665972960580655,
-        "records_count": 4709,
+        "records_count": 4711,
         "first_dt": "2025-11-21T11:58:55Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110059,12 +110059,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 5.722838859279e-06,
         "collateral_up": 6.217857369613e-06,
-        "debt": 0.021279227201246472,
+        "debt": 0.02128049540790567,
         "price": 3724.0179558880036,
         "tvl": 0.023155412491589363,
-        "records_count": 4452,
+        "records_count": 4454,
         "first_dt": "2025-11-03T08:00:03Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110077,12 +110077,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.047538076321404346,
         "collateral_up": 0.047855079081942385,
-        "debt": 0.019539821913339063,
+        "debt": 0.01953982191333963,
         "price": 0.5145905593553161,
         "tvl": 0.024625771912769618,
-        "records_count": 3544,
+        "records_count": 3546,
         "first_dt": "2025-07-05T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110095,12 +110095,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.04009253955327171,
         "collateral_up": 0.04305140469130298,
-        "debt": 0.018850382623998053,
+        "debt": 0.018850382623998595,
         "price": 0.5529991266346962,
         "tvl": 0.02380738919468741,
-        "records_count": 3712,
+        "records_count": 3714,
         "first_dt": "2025-04-04T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110113,12 +110113,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "syrupUSDC",
         "collateral": 0.014822,
         "collateral_up": 1.5215e-14,
-        "debt": 0.017454665283762067,
+        "debt": 0.017455355266325998,
         "price": 1.198870888988341,
         "tvl": 0.01776966431658519,
-        "records_count": 361,
+        "records_count": 363,
         "first_dt": "2026-11-14T15:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110149,12 +110149,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "svZCHF",
         "collateral": 0.002679514025957923,
         "collateral_up": 0.01122016366393168,
-        "debt": 0.013351684046471708,
+        "debt": 0.013351965487891143,
         "price": 1.2342381251105474,
         "tvl": 0.013848353764004527,
-        "records_count": 374,
+        "records_count": 376,
         "first_dt": "2026-11-13T07:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110185,12 +110185,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.740266959733e-06,
         "collateral_up": 8.990858068963e-06,
-        "debt": 0.010601185915906012,
+        "debt": 0.010601817729009316,
         "price": 1739.375618393834,
         "tvl": 0.01563847931359371,
-        "records_count": 359,
+        "records_count": 361,
         "first_dt": "2026-11-20T15:59:42Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110293,12 +110293,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.001421390416077699,
         "collateral_up": 0.003540224447656961,
-        "debt": 0.004998867510344964,
+        "debt": 0.004998867510345108,
         "price": 1.1116013250045285,
         "tvl": 0.003935318186828903,
-        "records_count": 5983,
+        "records_count": 5985,
         "first_dt": "2024-12-20T11:58:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110329,12 +110329,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.481088650784e-06,
         "collateral_up": 1.556495307528e-06,
-        "debt": 0.00449033135633587,
+        "debt": 0.004490598972639519,
         "price": 3988.3213984819945,
         "tvl": 0.006207803541650735,
-        "records_count": 4481,
+        "records_count": 4483,
         "first_dt": "2025-10-29T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110347,12 +110347,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "svZCHF",
         "collateral": 0.003525683490536163,
         "collateral_up": 0.003601725729619346,
-        "debt": 0.003698983053367154,
+        "debt": 0.003699061024583172,
         "price": 1.2342381251105474,
         "tvl": 0.0044453872116877995,
-        "records_count": 374,
+        "records_count": 376,
         "first_dt": "2026-11-13T07:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110383,12 +110383,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.01914280179771608,
         "collateral_up": 0.01914402185865101,
-        "debt": 0.002910122963563498,
+        "debt": 0.002910122963563582,
         "price": 0.22494720696533285,
         "tvl": 0.004306394247186825,
-        "records_count": 981,
+        "records_count": 983,
         "first_dt": "2026-04-23T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110401,12 +110401,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 0.0,
         "collateral_up": 0.004058602308931456,
-        "debt": 0.001965645329520393,
+        "debt": 0.00196564532952045,
         "price": 0.17242890250350035,
         "tvl": 0.0006998203418272234,
-        "records_count": 2898,
+        "records_count": 2900,
         "first_dt": "2026-03-15T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -110455,12 +110455,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 0.0,
         "collateral_up": 0.005748763856656426,
-        "debt": 0.001697421578694353,
+        "debt": 0.001697421578694402,
         "price": 0.17242890250350035,
         "tvl": 0.0009912530425550575,
-        "records_count": 2898,
+        "records_count": 2900,
         "first_dt": "2026-03-15T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -110491,12 +110491,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.002459526421222059,
         "collateral_up": 0.002656100950602057,
-        "debt": 0.001338854727733438,
+        "debt": 0.001338854727733476,
         "price": 0.7579351040519059,
         "tvl": 0.002013152150366936,
-        "records_count": 4441,
+        "records_count": 4443,
         "first_dt": "2025-02-03T03:57:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110509,12 +110509,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "asdCRV",
         "collateral": 0.009078504997301009,
         "collateral_up": 0.010226240229592676,
-        "debt": 0.001330420573685754,
+        "debt": 0.001330450828831178,
         "price": 0.5626030319266792,
         "tvl": 0.005753313758379419,
-        "records_count": 4919,
+        "records_count": 4921,
         "first_dt": "2025-11-03T23:58:13Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110563,12 +110563,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.009551687880768173,
         "collateral_up": 0.009992827572713948,
-        "debt": 0.001117823951306268,
+        "debt": 0.0011178239513063,
         "price": 0.14655744112780875,
         "tvl": 0.0014645232386883685,
-        "records_count": 160,
+        "records_count": 162,
         "first_dt": "2026-12-04T15:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110581,12 +110581,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.002621835795649276,
         "collateral_up": 0.00269335697505329,
-        "debt": 0.00106389550998224,
+        "debt": 0.001063895509982271,
         "price": 0.4956355287303897,
         "tvl": 0.0013349234083902203,
-        "records_count": 3534,
+        "records_count": 3536,
         "first_dt": "2025-10-11T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110599,12 +110599,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "ARB",
         "collateral": 0.009657233420919356,
         "collateral_up": 0.009782138151211314,
-        "debt": 0.001061577298316298,
+        "debt": 0.001061577298316328,
         "price": 0.23346118114429545,
         "tvl": 0.002283749526898468,
-        "records_count": 3702,
+        "records_count": 3704,
         "first_dt": "2026-01-31T19:58:46Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110671,12 +110671,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.0,
         "collateral_up": 0.000167319916970581,
-        "debt": 0.000656618125687236,
+        "debt": 0.000656675517930786,
         "price": 0.6363681336046696,
         "tvl": 0.00010647706327745691,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110689,12 +110689,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "fxSAVE",
         "collateral": 0.0004494325657913,
         "collateral_up": 0.00045858009958995,
-        "debt": 0.000441154140885541,
+        "debt": 0.000441161279568544,
         "price": 1.1243246264094402,
         "tvl": 0.0005155928991502744,
-        "records_count": 1340,
+        "records_count": 1342,
         "first_dt": "2026-08-02T07:59:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "LlamaLend",
@@ -110707,12 +110707,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.004293888750582618,
         "collateral_up": 0.004294656433468429,
-        "debt": 0.000367048007571688,
+        "debt": 0.000367080089702565,
         "price": 0.21130558517020223,
         "tvl": 0.0009074848907790201,
-        "records_count": 469,
+        "records_count": 471,
         "first_dt": "2026-07-08T03:59:55Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110725,12 +110725,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "OP",
         "collateral": 0.00015474715095413,
         "collateral_up": 0.000722663921841596,
-        "debt": 0.000134175997446618,
+        "debt": 0.000134175997446622,
         "price": 0.17242890250350035,
         "tvl": 0.00012460814692202176,
-        "records_count": 2898,
+        "records_count": 2900,
         "first_dt": "2026-03-15T20:00:01Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -110797,12 +110797,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 0.000433142836811723,
         "collateral_up": 0.000463939539454487,
-        "debt": 4.8759522975121e-05,
+        "debt": 4.8763784841049e-05,
         "price": 0.13757872172300484,
         "tvl": 6.382820879490789e-05,
-        "records_count": 191,
+        "records_count": 193,
         "first_dt": "2026-12-04T23:59:58Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -110941,12 +110941,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "CRV",
         "collateral": 4.51408176726e-07,
         "collateral_up": 1.855190313794e-06,
-        "debt": 3.251920639166e-06,
+        "debt": 3.252204875945e-06,
         "price": 0.6363681336046696,
         "tvl": 1.180583997470549e-06,
-        "records_count": 4593,
+        "records_count": 4595,
         "first_dt": "2025-10-11T00:00:04Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:04Z"
       },
       {
         "platform": "LlamaLend",
@@ -111070,9 +111070,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1.2771694758e-08,
         "price": 2215.7868616072215,
         "tvl": 21000.867370052547,
-        "records_count": 334,
+        "records_count": 336,
         "first_dt": "2026-11-20T15:59:55Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -111286,9 +111286,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 4.35906673e-10,
         "price": 60414.182707047126,
         "tvl": 620.4850717763817,
-        "records_count": 265,
+        "records_count": 267,
         "first_dt": "2026-11-20T19:59:59Z",
-        "last_dt": "2026-12-20T20:00:03Z"
+        "last_dt": "2026-12-21T00:00:01Z"
       },
       {
         "platform": "LlamaLend",
@@ -111970,9 +111970,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 2322774.909409615,
         "price": 54020.07244215103,
         "tvl": 2738025.6148490943,
-        "records_count": 115,
+        "records_count": 116,
         "first_dt": "2026-12-03T11:28:47Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -112006,9 +112006,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 2190553.445421704,
         "price": 53828.74095341569,
         "tvl": 2593391.4336373233,
-        "records_count": 115,
+        "records_count": 116,
         "first_dt": "2026-12-03T11:27:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -113266,9 +113266,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 559319.480813116,
         "price": 57781.122369967285,
         "tvl": 720391.3242750936,
-        "records_count": 113,
+        "records_count": 114,
         "first_dt": "2026-11-21T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -115084,9 +115084,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 282062.502151618,
         "price": 63628.220977588375,
         "tvl": 406793.172593683,
-        "records_count": 262,
+        "records_count": 265,
         "first_dt": "2026-11-18T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:54:11Z"
       },
       {
         "platform": "crvUSD",
@@ -115480,9 +115480,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 242286.93833946282,
         "price": 65507.48978988907,
         "tvl": 339350.38182951167,
-        "records_count": 220,
+        "records_count": 221,
         "first_dt": "2026-11-14T21:24:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -115891,12 +115891,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxETH",
         "collateral": 179.74527600034568,
         "collateral_up": 182.49530787150943,
-        "debt": 220532.7014453684,
+        "debt": 220540.1484775384,
         "price": 1838.6126454165055,
         "tvl": 330664.432715987,
-        "records_count": 96,
+        "records_count": 97,
         "first_dt": "2026-12-05T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -138268,9 +138268,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 18589.53734067276,
         "price": 81185.49189232274,
         "tvl": 25223.549702802866,
-        "records_count": 525,
+        "records_count": 526,
         "first_dt": "2026-06-05T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -138448,9 +138448,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 18016.973922296016,
         "price": 2394.71328856176,
         "tvl": 22743.859313804438,
-        "records_count": 923,
+        "records_count": 924,
         "first_dt": "2026-04-22T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -141184,9 +141184,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 12712.870354862884,
         "price": 1733.9493565198254,
         "tvl": 14725.518232642904,
-        "records_count": 249,
+        "records_count": 250,
         "first_dt": "2026-06-23T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -144154,9 +144154,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 8487.21017468759,
         "price": 2072.086859417672,
         "tvl": 9268.96692289308,
-        "records_count": 243,
+        "records_count": 244,
         "first_dt": "2026-11-10T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -144982,9 +144982,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 7551.060044424456,
         "price": 69429.15001455002,
         "tvl": 10424.572338611155,
-        "records_count": 234,
+        "records_count": 235,
         "first_dt": "2026-11-13T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -145414,9 +145414,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 7043.924846842991,
         "price": 51263.24221981723,
         "tvl": 7883.240370634198,
-        "records_count": 102,
+        "records_count": 103,
         "first_dt": "2026-12-04T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -145720,9 +145720,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 6769.1884942600345,
         "price": 2450.6008994419312,
         "tvl": 9394.55598775103,
-        "records_count": 230,
+        "records_count": 231,
         "first_dt": "2026-11-13T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -147124,9 +147124,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 4970.522129456922,
         "price": 63628.220977588375,
         "tvl": 7177.041900062978,
-        "records_count": 202,
+        "records_count": 203,
         "first_dt": "2026-11-18T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -147880,9 +147880,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 3769.346085320871,
         "price": 1568.1377522182918,
         "tvl": 5466.593055865847,
-        "records_count": 100,
+        "records_count": 101,
         "first_dt": "2026-12-05T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -148222,9 +148222,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 3430.9828186624172,
         "price": 51731.253421541995,
         "tvl": 3488.0640838905533,
-        "records_count": 105,
+        "records_count": 106,
         "first_dt": "2026-12-03T13:02:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -150922,9 +150922,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1005.971195368162,
         "price": 48619.47610035682,
         "tvl": 778.5743010649593,
-        "records_count": 93,
+        "records_count": 94,
         "first_dt": "2026-12-04T21:06:59Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -150940,9 +150940,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1002.7875418104308,
         "price": 65651.89798285917,
         "tvl": 952.177050242561,
-        "records_count": 224,
+        "records_count": 225,
         "first_dt": "2026-11-14T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -151423,12 +151423,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.7461629517293118,
         "collateral_up": 0.7499346467146388,
-        "debt": 772.9414910574511,
+        "debt": 772.9666933250028,
         "price": 1568.1377522182918,
         "tvl": 1170.8362285600833,
-        "records_count": 97,
+        "records_count": 98,
         "first_dt": "2026-12-03T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -152056,9 +152056,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 392.4739433721991,
         "price": 2294.240768283146,
         "tvl": 520.6272768604485,
-        "records_count": 220,
+        "records_count": 221,
         "first_dt": "2026-11-14T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -152755,12 +152755,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.0579758895871694,
         "collateral_up": 0.06578652396323717,
-        "debt": 145.41011722966607,
+        "debt": 145.41485842252675,
         "price": 2570.5738779198173,
         "tvl": 149.09709384590442,
-        "records_count": 445,
+        "records_count": 446,
         "first_dt": "2026-10-07T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -152881,12 +152881,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxETH",
         "collateral": 0.07267377512637348,
         "collateral_up": 0.07702497788621424,
-        "debt": 135.56676652871548,
+        "debt": 135.57477257443054,
         "price": 1839.9848755469616,
         "tvl": 133.7956720593144,
-        "records_count": 41,
+        "records_count": 42,
         "first_dt": "2026-12-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -152899,12 +152899,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "sfrxETH",
         "collateral": 0.07246816753431994,
         "collateral_up": 0.07680705993433101,
-        "debt": 135.35916022339262,
+        "debt": 135.3671540086871,
         "price": 1839.9848755469616,
         "tvl": 133.41713928168636,
-        "records_count": 41,
+        "records_count": 42,
         "first_dt": "2026-12-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -153262,9 +153262,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 80.15993099545996,
         "price": 69126.39561057935,
         "tvl": 72.76451781156426,
-        "records_count": 229,
+        "records_count": 230,
         "first_dt": "2026-11-13T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -153406,9 +153406,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 70.17247941603486,
         "price": 106704.87911788205,
         "tvl": 103.59123074522235,
-        "records_count": 2473,
+        "records_count": 2474,
         "first_dt": "2025-11-04T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -154159,12 +154159,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.004033595343539577,
         "collateral_up": 0.004722781333440919,
-        "debt": 25.641678102767386,
+        "debt": 25.642514166608564,
         "price": 2781.256089765761,
         "tvl": 11.223184394203706,
-        "records_count": 1946,
+        "records_count": 1947,
         "first_dt": "2025-11-21T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -155707,12 +155707,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000598769175664104,
         "collateral_up": 0.000632151556536597,
-        "debt": 2.559939690645315,
+        "debt": 2.5600231591688014,
         "price": 2781.256089765761,
         "tvl": 1.6659625677363505,
-        "records_count": 1946,
+        "records_count": 1947,
         "first_dt": "2025-11-21T12:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -155869,12 +155869,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000788672210595692,
         "collateral_up": 0.000792083537504785,
-        "debt": 2.16221270688157,
+        "debt": 2.1622832072542018,
         "price": 2524.9325992338577,
         "tvl": 1.9921362581803976,
-        "records_count": 1681,
+        "records_count": 1682,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -155905,12 +155905,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000865171079378045,
         "collateral_up": 0.000882882503483985,
-        "debt": 2.0979929039778233,
+        "debt": 2.098061310421389,
         "price": 2460.7805494367262,
         "tvl": 2.129879046572155,
-        "records_count": 2068,
+        "records_count": 2069,
         "first_dt": "2025-02-28T03:59:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156031,12 +156031,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000418728203516359,
         "collateral_up": 0.000433753325142742,
-        "debt": 2.034768631405563,
+        "debt": 2.034834976379986,
         "price": 2805.9245008807507,
         "tvl": 1.175353478781476,
-        "records_count": 1964,
+        "records_count": 1965,
         "first_dt": "2025-11-21T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156139,12 +156139,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000933273124327309,
         "collateral_up": 0.000969692530702518,
-        "debt": 1.804266503310095,
+        "debt": 1.8043253326104718,
         "price": 2122.7270694545796,
         "tvl": 1.9820538167347306,
-        "records_count": 1204,
+        "records_count": 1205,
         "first_dt": "2025-03-10T19:59:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156178,9 +156178,9 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "debt": 1.7023309929630415,
         "price": 4258.266745790817,
         "tvl": 1.903711830790858,
-        "records_count": 2624,
+        "records_count": 2625,
         "first_dt": "2025-10-10T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156265,12 +156265,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.00038939904396708,
         "collateral_up": 0.000389669536588889,
-        "debt": 1.4654577961758246,
+        "debt": 1.4655055783946498,
         "price": 3926.705435845098,
         "tvl": 1.529445012195006,
-        "records_count": 2504,
+        "records_count": 2505,
         "first_dt": "2025-10-11T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156319,12 +156319,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000350764536461791,
         "collateral_up": 0.000410334271935758,
-        "debt": 1.3970859222477643,
+        "debt": 1.3971314751565063,
         "price": 2744.736893804201,
         "tvl": 0.9631666985367423,
-        "records_count": 1913,
+        "records_count": 1914,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156409,12 +156409,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.215e-05,
         "collateral_up": 1.279e-15,
-        "debt": 1.1741947456072945,
+        "debt": 1.1742331164903823,
         "price": 89282.22525591972,
         "tvl": 1.0847790368594261,
-        "records_count": 2110,
+        "records_count": 2111,
         "first_dt": "2025-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156931,12 +156931,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000262669097104023,
         "collateral_up": 0.000266346831842443,
-        "debt": 0.9822615163569804,
+        "debt": 0.9822935436421337,
         "price": 3831.286808622679,
         "tvl": 1.0066269935993153,
-        "records_count": 2484,
+        "records_count": 2485,
         "first_dt": "2025-10-12T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -156949,12 +156949,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000213443341597506,
         "collateral_up": 0.000218712066225274,
-        "debt": 0.9783611649281219,
+        "debt": 0.9783930650397421,
         "price": 2853.471335251756,
         "tvl": 0.6092731690150573,
-        "records_count": 1987,
+        "records_count": 1988,
         "first_dt": "2025-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157201,12 +157201,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000143007498777809,
         "collateral_up": 0.000153669753641538,
-        "debt": 0.7994809375071978,
+        "debt": 0.7995070051109202,
         "price": 2750.2143507716323,
         "tvl": 0.39345494516032853,
-        "records_count": 1929,
+        "records_count": 1930,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157237,12 +157237,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000476212013443894,
         "collateral_up": 0.000513496447954801,
-        "debt": 0.7637107681327567,
+        "debt": 0.7637356694264941,
         "price": 1723.6579740605077,
         "tvl": 0.8213401307639324,
-        "records_count": 290,
+        "records_count": 291,
         "first_dt": "2026-06-05T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157291,12 +157291,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000303215404780341,
         "collateral_up": 0.000329346231691582,
-        "debt": 0.7289601652309643,
+        "debt": 0.7289839334583543,
         "price": 2209.3839515062846,
         "tvl": 0.6702485954028589,
-        "records_count": 1153,
+        "records_count": 1154,
         "first_dt": "2026-02-05T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157399,12 +157399,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000184004699352457,
         "collateral_up": 0.000209424529865843,
-        "debt": 0.6253657649341963,
+        "debt": 0.6253861553977795,
         "price": 2853.471335251756,
         "tvl": 0.5252615596837192,
-        "records_count": 3109,
+        "records_count": 3110,
         "first_dt": "2025-02-03T03:57:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157525,12 +157525,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000113436968964063,
         "collateral_up": 0.000117507399953187,
-        "debt": 0.551541316997748,
+        "debt": 0.5515593003664733,
         "price": 2805.9245008807507,
         "tvl": 0.3184130779218669,
-        "records_count": 1964,
+        "records_count": 1965,
         "first_dt": "2025-11-21T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157633,12 +157633,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000105670884284117,
         "collateral_up": 0.000112306564549936,
-        "debt": 0.505119904878182,
+        "debt": 0.5051363746461214,
         "price": 2897.179447823464,
         "tvl": 0.3062598207458252,
-        "records_count": 1995,
+        "records_count": 1996,
         "first_dt": "2025-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157651,12 +157651,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000117832965059697,
         "collateral_up": 0.000139607697887536,
-        "debt": 0.5001610766554763,
+        "debt": 0.5001773847375479,
         "price": 2750.2143507716323,
         "tvl": 0.3242055191990385,
-        "records_count": 1929,
+        "records_count": 1930,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157831,12 +157831,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.2698732958133e-05,
         "collateral_up": 8.5291724994048e-05,
-        "debt": 0.39975311465104124,
+        "debt": 0.39976614886523026,
         "price": 2818.768273273923,
         "tvl": 0.2331938564273319,
-        "records_count": 1971,
+        "records_count": 1972,
         "first_dt": "2025-11-21T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157849,12 +157849,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.0555909149099e-05,
         "collateral_up": 8.3446477117831e-05,
-        "debt": 0.39289979036156036,
+        "debt": 0.3929126011185869,
         "price": 2805.9245008807507,
         "tvl": 0.22611724564929853,
-        "records_count": 1964,
+        "records_count": 1965,
         "first_dt": "2025-11-21T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157957,12 +157957,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 9.9555802336198e-05,
         "collateral_up": 0.000118820973239913,
-        "debt": 0.300186718644776,
+        "debt": 0.3001965064308973,
         "price": 2682.161484877003,
         "tvl": 0.26714355959541813,
-        "records_count": 2508,
+        "records_count": 2509,
         "first_dt": "2025-02-25T07:58:23Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -157975,12 +157975,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 4.86e-06,
         "collateral_up": 4.88e-16,
-        "debt": 0.29051330699850286,
+        "debt": 0.2905228005277321,
         "price": 64688.85102458629,
         "tvl": 0.3143878159794899,
-        "records_count": 453,
+        "records_count": 454,
         "first_dt": "2026-06-04T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158047,12 +158047,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 6.3662024438888e-05,
         "collateral_up": 7.6933118546539e-05,
-        "debt": 0.2249851804224357,
+        "debt": 0.22499251621276106,
         "price": 2625.853761547268,
         "tvl": 0.16724409945911467,
-        "records_count": 1817,
+        "records_count": 1818,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158083,12 +158083,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 7.1843031391245e-05,
         "collateral_up": 7.7592523008215e-05,
-        "debt": 0.22206134316429854,
+        "debt": 0.22206858362098,
         "price": 2577.642682337994,
         "tvl": 0.18526325666562968,
-        "records_count": 1808,
+        "records_count": 1809,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158101,12 +158101,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 6.1637132066651e-05,
         "collateral_up": 7.4480992560884e-05,
-        "debt": 0.2119236588133155,
+        "debt": 0.2119305687241066,
         "price": 2625.853761547268,
         "tvl": 0.16192457608076213,
-        "records_count": 1817,
+        "records_count": 1818,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158173,12 +158173,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.0153387661544e-05,
         "collateral_up": 8.474575064357e-05,
-        "debt": 0.20064812235944227,
+        "debt": 0.20065466462392406,
         "price": 2460.7805494367262,
         "tvl": 0.1973246430796327,
-        "records_count": 1981,
+        "records_count": 1982,
         "first_dt": "2025-02-28T03:59:35Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158209,12 +158209,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 4.3111498666645e-05,
         "collateral_up": 5.1325625666754e-05,
-        "debt": 0.18632675578067037,
+        "debt": 0.18633283108754098,
         "price": 2750.2143507716323,
         "tvl": 0.11861718794194592,
-        "records_count": 1929,
+        "records_count": 1930,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158227,12 +158227,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.2533104291762e-05,
         "collateral_up": 8.6599646250087e-05,
-        "debt": 0.18328349868501412,
+        "debt": 0.1832894747644782,
         "price": 2134.1187285522865,
         "tvl": 0.17622204324085844,
-        "records_count": 980,
+        "records_count": 981,
         "first_dt": "2026-02-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158281,12 +158281,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.6571161411897e-05,
         "collateral_up": 9.1508630788054e-05,
-        "debt": 0.1698803211337197,
+        "debt": 0.16988586019373203,
         "price": 1949.6241174342927,
         "tvl": 0.16887273279371942,
-        "records_count": 707,
+        "records_count": 708,
         "first_dt": "2026-02-06T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158371,12 +158371,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 9.2642115366563e-05,
         "collateral_up": 9.9879088630011e-05,
-        "debt": 0.14907357335575044,
+        "debt": 0.14907843399801646,
         "price": 1723.6579740605077,
         "tvl": 0.1597831999740398,
-        "records_count": 290,
+        "records_count": 291,
         "first_dt": "2026-06-05T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158407,12 +158407,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 3.1126519685323e-05,
         "collateral_up": 3.4670973760805e-05,
-        "debt": 0.1351236025867583,
+        "debt": 0.1351280083810187,
         "price": 2750.2143507716323,
         "tvl": 0.08563927210191184,
-        "records_count": 1929,
+        "records_count": 1930,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158443,12 +158443,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 3.2661398391988e-05,
         "collateral_up": 3.2960129434221e-05,
-        "debt": 0.13157741996176678,
+        "debt": 0.1315817101304018,
         "price": 4372.338358365548,
         "tvl": 0.14283964515658218,
-        "records_count": 2688,
+        "records_count": 2689,
         "first_dt": "2025-09-07T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158479,12 +158479,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 2.7420861277441e-05,
         "collateral_up": 2.9864939348047e-05,
-        "debt": 0.1271925352530096,
+        "debt": 0.12719668244958413,
         "price": 4659.088140161672,
         "tvl": 0.12778607451009183,
-        "records_count": 2907,
+        "records_count": 2908,
         "first_dt": "2025-08-15T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158515,12 +158515,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 2.863612955167e-05,
         "collateral_up": 3.3968412466061e-05,
-        "debt": 0.1074646518719724,
+        "debt": 0.10746815582788648,
         "price": 3128.1086955599108,
         "tvl": 0.08961089427022512,
-        "records_count": 2272,
+        "records_count": 2273,
         "first_dt": "2025-11-16T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158533,12 +158533,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.3114655624384e-05,
         "collateral_up": 1.358844509403e-05,
-        "debt": 0.10325458652296496,
+        "debt": 0.10325795320691916,
         "price": 3551.570337630789,
         "tvl": 0.046591210348899036,
-        "records_count": 2444,
+        "records_count": 2445,
         "first_dt": "2025-11-04T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158587,12 +158587,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 4.850283222017e-05,
         "collateral_up": 5.1702874869773e-05,
-        "debt": 0.09256247630422604,
+        "debt": 0.09256549436486847,
         "price": 1710.099253397612,
         "tvl": 0.08299636004225214,
-        "records_count": 276,
+        "records_count": 277,
         "first_dt": "2026-06-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158605,12 +158605,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 3.9852168490423e-05,
         "collateral_up": 4.1825022371966e-05,
-        "debt": 0.09113186785194591,
+        "debt": 0.09113483926665536,
         "price": 2134.1187285522865,
         "tvl": 0.08509108417120499,
-        "records_count": 980,
+        "records_count": 981,
         "first_dt": "2026-02-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158641,12 +158641,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 1.42e-06,
         "collateral_up": 1.5e-16,
-        "debt": 0.08141705418951968,
+        "debt": 0.08141971477395793,
         "price": 60444.68482526159,
         "tvl": 0.08583145245187161,
-        "records_count": 145,
+        "records_count": 146,
         "first_dt": "2026-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158659,12 +158659,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.4302770951386e-05,
         "collateral_up": 1.5652961892347e-05,
-        "debt": 0.07121074577906247,
+        "debt": 0.07121306765243637,
         "price": 2897.179447823464,
         "tvl": 0.04145334700917432,
-        "records_count": 1995,
+        "records_count": 1996,
         "first_dt": "2025-11-20T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158695,12 +158695,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.5822452172841e-05,
         "collateral_up": 1.883713817589e-05,
-        "debt": 0.06850855377217904,
+        "debt": 0.0685107875387988,
         "price": 2750.2143507716323,
         "tvl": 0.04353397216832101,
-        "records_count": 1929,
+        "records_count": 1930,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158749,12 +158749,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.7616530586947e-05,
         "collateral_up": 2.1597746710404e-05,
-        "debt": 0.06289880623984237,
+        "debt": 0.06290085709694071,
         "price": 2577.642682337994,
         "tvl": 0.04543071890233778,
-        "records_count": 1808,
+        "records_count": 1809,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158767,12 +158767,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.5426180889671e-05,
         "collateral_up": 1.8306098742729e-05,
-        "debt": 0.05309974376557373,
+        "debt": 0.05310147511777151,
         "price": 2625.853761547268,
         "tvl": 0.04052520121419391,
-        "records_count": 1826,
+        "records_count": 1827,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158857,12 +158857,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 1.5932455895605e-05,
         "collateral_up": 1.6528459786095e-05,
-        "debt": 0.04526017993715928,
+        "debt": 0.04526163941114489,
         "price": 2283.27218379477,
         "tvl": 0.03639466182575798,
-        "records_count": 216,
+        "records_count": 217,
         "first_dt": "2026-11-15T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158893,12 +158893,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 2.4039962339815e-05,
         "collateral_up": 2.4238817618021e-05,
-        "debt": 0.04360225655626809,
+        "debt": 0.043603662568335345,
         "price": 2107.5673142766177,
         "tvl": 0.05069007768145296,
-        "records_count": 138,
+        "records_count": 139,
         "first_dt": "2026-11-25T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158965,12 +158965,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WBTC",
         "collateral": 3.4e-07,
         "collateral_up": 5.4e-17,
-        "debt": 0.038663111874670045,
+        "debt": 0.038664375325857425,
         "price": 76264.15416848178,
         "tvl": 0.025929812417283857,
-        "records_count": 272,
+        "records_count": 273,
         "first_dt": "2026-11-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -158983,12 +158983,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 8.149016568697e-06,
         "collateral_up": 9.532949979603e-06,
-        "debt": 0.0321831583674008,
+        "debt": 0.03218420772052418,
         "price": 2744.736893804201,
         "tvl": 0.022376439374303975,
-        "records_count": 1913,
+        "records_count": 1914,
         "first_dt": "2026-01-31T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159037,12 +159037,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 1.1124360927091e-05,
         "collateral_up": 1.1772489435294e-05,
-        "debt": 0.021791303761024155,
+        "debt": 0.021792014280868206,
         "price": 2142.2825341301514,
         "tvl": 0.023843296606902244,
-        "records_count": 1069,
+        "records_count": 1070,
         "first_dt": "2026-02-05T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159109,12 +159109,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 2.331495589162e-06,
         "collateral_up": 2.570492386089e-06,
-        "debt": 0.017789180149915988,
+        "debt": 0.017789753785409486,
         "price": 3116.200753921655,
         "tvl": 0.007267978805097728,
-        "records_count": 388,
+        "records_count": 389,
         "first_dt": "2026-10-15T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159145,12 +159145,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 9.093799348912e-06,
         "collateral_up": 9.804165606426e-06,
-        "debt": 0.01715963033278695,
+        "debt": 0.0171601898338614,
         "price": 1949.6241174342927,
         "tvl": 0.01773929469535353,
-        "records_count": 712,
+        "records_count": 713,
         "first_dt": "2026-02-06T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159163,12 +159163,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 9.486024637898e-06,
         "collateral_up": 9.536235074954e-06,
-        "debt": 0.016565868195702434,
+        "debt": 0.016566408336770453,
         "price": 1949.6241174342927,
         "tvl": 0.018503718647696798,
-        "records_count": 917,
+        "records_count": 918,
         "first_dt": "2025-03-30T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159181,12 +159181,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 5.386907028299e-06,
         "collateral_up": 5.537155971863e-06,
-        "debt": 0.01639343612760313,
+        "debt": 0.01639397064640974,
         "price": 2577.642682337994,
         "tvl": 0.013891058637901889,
-        "records_count": 1754,
+        "records_count": 1755,
         "first_dt": "2026-01-31T20:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159217,12 +159217,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 7.283449845335e-06,
         "collateral_up": 8.461002360289e-06,
-        "debt": 0.015210037267326617,
+        "debt": 0.015210533200632198,
         "price": 1749.9632980146262,
         "tvl": 0.012754230914626843,
-        "records_count": 313,
+        "records_count": 314,
         "first_dt": "2026-06-05T08:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159235,12 +159235,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 9.080426624634e-06,
         "collateral_up": 9.979466370123e-06,
-        "debt": 0.01475828378940765,
+        "debt": 0.014758764992992873,
         "price": 1710.099253397612,
         "tvl": 0.015538410257688524,
-        "records_count": 288,
+        "records_count": 289,
         "first_dt": "2025-04-08T16:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159343,12 +159343,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 1.151260009634e-06,
         "collateral_up": 1.211150056022e-06,
-        "debt": 0.004824990703865093,
+        "debt": 0.004825146292031619,
         "price": 3461.147065310854,
         "tvl": 0.003985891353810487,
-        "records_count": 599,
+        "records_count": 600,
         "first_dt": "2026-09-12T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159433,12 +159433,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "wstETH",
         "collateral": 8.2351062381e-07,
         "collateral_up": 8.66350719921e-07,
-        "debt": 0.00345137572236322,
+        "debt": 0.003451487016509384,
         "price": 3461.147065310854,
         "tvl": 0.002851157729572213,
-        "records_count": 599,
+        "records_count": 600,
         "first_dt": "2026-09-12T04:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -159667,12 +159667,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
         "collateral_token": "WETH",
         "collateral": 0.000190674352459263,
         "collateral_up": 0.000192741936929243,
-        "debt": 9.715732715096e-06,
+        "debt": 9.716049502975e-06,
         "price": 2437.447812830382,
         "tvl": 0.46495152530160927,
-        "records_count": 1419,
+        "records_count": 1420,
         "first_dt": "2026-02-02T00:00:11Z",
-        "last_dt": "2026-12-20T20:00:11Z"
+        "last_dt": "2026-12-21T00:00:11Z"
       },
       {
         "platform": "crvUSD",
@@ -161652,40 +161652,40 @@ window.SOFT_LIQUIDATIONS_DATA = {
     "network_stats": {
       "ETHEREUM": {
         "positions": 3773,
-        "tvl": 587057926.2710782,
-        "debt": 561609345.8614823
+        "tvl": 587057947.0759145,
+        "debt": 561609391.815555
       },
       "FRAXTAL": {
         "positions": 175,
         "tvl": 2996139.956695285,
-        "debt": 2581572.019410002
+        "debt": 2581572.022387274
       },
       "ARBITRUM": {
         "positions": 1030,
         "tvl": 22828120.775645643,
-        "debt": 16436050.693509078
+        "debt": 16436052.319029557
       },
       "OPTIMISM": {
         "positions": 98,
         "tvl": 388534.73995417304,
-        "debt": 183080.05555554526
+        "debt": 183080.0555620247
       },
       "SONIC": {
         "positions": 5,
         "tvl": 2863.2041670972117,
-        "debt": 2588.8952969519887
+        "debt": 2588.95995281504
       }
     },
     "token_stats": {
       "CRV": {
         "positions": 420,
         "tvl": 59928115.817611694,
-        "debt": 65249943.84788856
+        "debt": 65249944.898675494
       },
       "fxSAVE": {
         "positions": 25,
         "tvl": 6753364.326276669,
-        "debt": 6766824.218517586
+        "debt": 6766824.218517592
       },
       "sUSDe": {
         "positions": 21,
@@ -161695,22 +161695,22 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "wstETH": {
         "positions": 743,
         "tvl": 100969879.65469487,
-        "debt": 90267270.44919854
+        "debt": 90267270.44929722
       },
       "WFRAX": {
         "positions": 62,
         "tvl": 1194992.2254769972,
-        "debt": 892111.8749206768
+        "debt": 892111.8749206804
       },
       "WETH": {
         "positions": 1947,
         "tvl": 201969334.334182,
-        "debt": 188636379.2659798
+        "debt": 188636379.31433335
       },
       "WBTC": {
         "positions": 879,
         "tvl": 98224744.38104174,
-        "debt": 98896908.17084987
+        "debt": 98896908.72967099
       },
       "tBTC": {
         "positions": 73,
@@ -161720,42 +161720,42 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "asdCRV": {
         "positions": 49,
         "tvl": 5144957.102059711,
-        "debt": 1398466.6625611507
+        "debt": 1398466.662561181
       },
       "ARB": {
         "positions": 209,
         "tvl": 1274668.7059406668,
-        "debt": 973845.5690212892
+        "debt": 973845.5690212905
       },
       "USDe": {
         "positions": 33,
         "tvl": 473549.8261805744,
-        "debt": 464299.51130972
+        "debt": 464299.51213180594
       },
       "FXN": {
         "positions": 17,
         "tvl": 63330.94796007814,
-        "debt": 124386.5652510495
+        "debt": 124386.56525105028
       },
       "sfrxETH": {
         "positions": 209,
         "tvl": 22905473.591679517,
-        "debt": 21254928.90138601
+        "debt": 21254936.36441801
       },
       "sfrxUSD": {
         "positions": 38,
-        "tvl": 23246096.01727549,
-        "debt": 22441031.11131365
+        "tvl": 23246116.82211176,
+        "debt": 22441047.79617248
       },
       "SQUID": {
         "positions": 10,
         "tvl": 93811.69427096522,
-        "debt": 162182.43967950798
+        "debt": 162182.43967951194
       },
       "dlcBTC": {
         "positions": 28,
         "tvl": 42065.32822713009,
-        "debt": 90039.47590959955
+        "debt": 90039.47590960193
       },
       "ynETHx": {
         "positions": 2,
@@ -161795,7 +161795,7 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "sDOLA": {
         "positions": 49,
         "tvl": 41649520.52441797,
-        "debt": 40914798.6664114
+        "debt": 40914820.442213535
       },
       "sreUSD": {
         "positions": 20,
@@ -161805,12 +161805,12 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "UwU": {
         "positions": 8,
         "tvl": 1137847.7826729757,
-        "debt": 1384110.333009692
+        "debt": 1384110.3330096935
       },
       "syrupUSDC": {
         "positions": 3,
         "tvl": 1017969.7944768493,
-        "debt": 998454.9933793377
+        "debt": 998454.9933800277
       },
       "ynETH": {
         "positions": 9,
@@ -161830,7 +161830,7 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "OP": {
         "positions": 36,
         "tvl": 55348.68917272515,
-        "debt": 41944.52515212877
+        "debt": 41944.52515212899
       },
       "ycvxCRV": {
         "positions": 3,
@@ -161850,17 +161850,17 @@ window.SOFT_LIQUIDATIONS_DATA = {
       "svZCHF": {
         "positions": 4,
         "tvl": 2123.5927335700003,
-        "debt": 1995.6006412178428
+        "debt": 1995.6006415772556
       },
       "wstUSR": {
         "positions": 4,
         "tvl": 6795.018358367208,
-        "debt": 981.300739867468
+        "debt": 981.3007398674923
       },
       "wS": {
         "positions": 2,
         "tvl": 1685.6765190424055,
-        "debt": 1171.3054006735947
+        "debt": 1171.3700565366462
       },
       "XAUM": {
         "positions": 4,
